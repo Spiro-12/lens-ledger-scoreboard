@@ -1,0 +1,18 @@
+Lens & Ledger decision-log and forward-forecast fingerprint (paths, sizes and hashes only, no content)
+utc_date: 2026-11-30
+written_utc: 2026-11-30T15:10:02Z
+rolling_sha256: d8b820023bead60fe8909f23d1f3abd8fb8374bdf0537588b3a6a7f2e23f7fbf
+rule: sha256 of lines '<sha256>  <bytes>  <path>\n' sorted by path (path relative to raw/, or forward/<label>/... for forward-test forecast files); each file hashed over its first <bytes> bytes
+files: 11
+
+893ddc0a0a5762d3dea0109d5de6d6bae8709e3479aa496da7946da824ab76b5  542  decisions/2026-11-30/contest_comments-04-20261130T045421-53926.jsonl.gz
+d90f3fc7e1dd0161d0780b664eaa4d08bc5a6d8ff0d9ff3fc54a09959b9d116a  541  decisions/2026-11-30/contest_comments-09-20261130T095836-17035.jsonl.gz
+d36005821882c623fca8542d52bd83e6838827f9c58605dde94308a745f30a88  1078  decisions/2026-11-30/contest_comments-15-20261130T150348-36007.jsonl.gz
+77d91676fa90f93df4aaf12ccecceafb3ba814afcbfba28df58eb9c52497152b  1071  decisions/2026-11-30/contest_forecasts-00-20261130T004942-39514.jsonl.gz
+62c4494b1e9b185b72104578e81fb5afd5bd0429fa91acd8bff1b06af368453e  1724  decisions/2026-11-30/contest_forecasts-04-20261130T045421-53926.jsonl.gz
+585aebda98e983c4ec0efd1d996683f75eb0c5f58ea4ec181d1fbcc9d47f1161  1093  decisions/2026-11-30/contest_forecasts-09-20261130T095836-17035.jsonl.gz
+de84414670bc731f455c5ca3ca48a6048e2e92f7038dd73d499b2dee83238340  4103  decisions/2026-11-30/contest_forecasts-15-20261130T150348-36007.jsonl.gz
+0dafdf923c7bb7207e91ac6c9883d56351806ff64162270dde21ab82957c12c5  222  decisions/2026-11-30/contest_submissions-00-20261130T004942-39514.jsonl.gz
+ec16f089ad38a11e575972088686840f747c39ee5997a72f49e2482740f2d68f  233  decisions/2026-11-30/contest_submissions-04-20261130T045421-53926.jsonl.gz
+c03bf3327c29fa06648562234a1213057f9a394719b72033483e159b7134a18c  233  decisions/2026-11-30/contest_submissions-09-20261130T095836-17035.jsonl.gz
+e75ca1468e281e760f4b08ba05fe823e923be7db71cedcac1d9e16f28e16c07b  465  decisions/2026-11-30/contest_submissions-15-20261130T150348-36007.jsonl.gz
