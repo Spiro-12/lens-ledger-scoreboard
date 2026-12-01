@@ -1,0 +1,19 @@
+Lens & Ledger decision-log and forward-forecast fingerprint (paths, sizes and hashes only, no content)
+utc_date: 2026-12-01
+written_utc: 2026-12-01T03:34:28Z
+rolling_sha256: 475b0030d8c844be10416e2920034c93086a15d2c70135fb88e8045eca5e7498
+rule: sha256 of lines '<sha256>  <bytes>  <path>\n' sorted by path (path relative to raw/, or forward/<label>/... for forward-test forecast files); each file hashed over its first <bytes> bytes
+files: 12
+
+f796b7ead12a19dbf88c39f662a86ea0975362b691d2d0e41cff938e000ff830  1858  decisions/2026-12-01/contest_comments-00-20261201T002106-82238.jsonl.gz
+b14d177949546a05e098e096108c4d4066f97895ae9352ab5d9759fd7230f822  532  decisions/2026-12-01/contest_comments-01-20261201T012345-90720.jsonl.gz
+983f713fc8f8d6c0db76a342765efc749272ad6e4d44be14e4cf1a6447fd5af3  1587  decisions/2026-12-01/contest_comments-02-20261201T022517-4642.jsonl.gz
+905c65050ecf5126581b1ffb8f8d3b51d7a1d477b9e882e9029fd85cc6c58e9a  2127  decisions/2026-12-01/contest_comments-03-20261201T032723-25930.jsonl.gz
+c663c199f727f1b423754e6d9fa5481598517238d7f2911dc80ac6e313f40a98  6932  decisions/2026-12-01/contest_forecasts-00-20261201T002106-82238.jsonl.gz
+1ff71cf6088969fd9c6f85dda5e00f112a7cdf762793b48d04687bb553f5b7d8  2912  decisions/2026-12-01/contest_forecasts-01-20261201T012345-90720.jsonl.gz
+8a6a402b58f838631f580177b5099a033cd935ab418c00c2546c3bde1bbff5fb  6082  decisions/2026-12-01/contest_forecasts-02-20261201T022517-4642.jsonl.gz
+30902f9164af591fb838be61b6d792bd74f821cb87ec9b0530b45ed81768e179  8022  decisions/2026-12-01/contest_forecasts-03-20261201T032723-25930.jsonl.gz
+04860c6c55260bbbae06aa408f068a214803878bed894680254b7fbb7c8a1cba  899  decisions/2026-12-01/contest_submissions-00-20261201T002106-82238.jsonl.gz
+c5236092a6bdea49e2804c9134a840576ddbcafad04c5d2157b59fd5364af0d0  447  decisions/2026-12-01/contest_submissions-01-20261201T012345-90720.jsonl.gz
+d609ffca133ed879f683a6969b01a766d5e22b45a8a87bb61e7ce1e15f38718d  675  decisions/2026-12-01/contest_submissions-02-20261201T022517-4642.jsonl.gz
+379c0572316a91729cd98e6c2f925f70ea353ed0198964c3fd23eb75e749f94c  906  decisions/2026-12-01/contest_submissions-03-20261201T032723-25930.jsonl.gz
