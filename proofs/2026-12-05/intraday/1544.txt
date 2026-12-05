@@ -1,0 +1,21 @@
+Lens & Ledger decision-log and forward-forecast fingerprint (paths, sizes and hashes only, no content)
+utc_date: 2026-12-05
+written_utc: 2026-12-05T15:44:55Z
+rolling_sha256: 71f9bd841552c593906fc1750f54c6632ae43debee557c0beef6326d201047c2
+rule: sha256 of lines '<sha256>  <bytes>  <path>\n' sorted by path (path relative to raw/, or forward/<label>/... for forward-test forecast files); each file hashed over its first <bytes> bytes
+files: 14
+
+43f131a53e27038b2ca657c642c52197c7bea5f544f9d4de7ae65b88c5d681e7  545  decisions/2026-12-05/contest_comments-03-20261205T032821-73240.jsonl.gz
+c10a079426e002b1db6879648e4071d2b81d858ce4509f83d552d96db0315d77  547  decisions/2026-12-05/contest_comments-09-20261205T093421-98583.jsonl.gz
+ebca0452fe748e41ee51bba50d8a59f4f9b201cab66bf715223542f409df1286  554  decisions/2026-12-05/contest_comments-12-20261205T123719-12090.jsonl.gz
+d1b807ebebd4514b4f5c67b396293c70a7c144df5c8d9a5f0dffe32e90b1ddba  1073  decisions/2026-12-05/contest_comments-15-20261205T154031-26083.jsonl.gz
+84dddad8bea4ef731c29468008295ef0755c1be4f588ad3a95e5e51babacd9ec  2983  decisions/2026-12-05/contest_forecasts-03-20261205T032821-73240.jsonl.gz
+3fc956deff415a4627ea227c65ed97452ce03afb8916668861ebf059e682a690  2857  decisions/2026-12-05/contest_forecasts-09-20261205T093421-98583.jsonl.gz
+83640565397cfb5ec211ee0a2452497c9e89ff02d15694f2d822d91f312aa4a2  1925  decisions/2026-12-05/contest_forecasts-12-20261205T123719-12090.jsonl.gz
+091c06a8c2df63b4b57c23aec92cfcd9b8dd51d5955e99e84959fe246aefdd68  3560  decisions/2026-12-05/contest_forecasts-15-20261205T154031-26083.jsonl.gz
+a62b59116f7399446901aa5de26b409c3d46be940884d02d129c8148bb989f57  454  decisions/2026-12-05/contest_submissions-03-20261205T032821-73240.jsonl.gz
+588d8a56c92fd4c184b521d31e1e9136c99b3be9979bb42cd2467e1b5c8a9f26  231  decisions/2026-12-05/contest_submissions-09-20261205T093421-98583.jsonl.gz
+8a32fef3a3c566e29a957aa6b53b23bcb4b1c0872465a5c36faee2feb34a1951  233  decisions/2026-12-05/contest_submissions-12-20261205T123719-12090.jsonl.gz
+e26a5db2786313cb1f804262fce594156900ec4b3d83730933202dc006716d3c  463  decisions/2026-12-05/contest_submissions-15-20261205T154031-26083.jsonl.gz
+dfe052de6a6b6c1eba0cbffb592c2c4e3b2d520e74d3a365db728f96e70384b7  127071  forward/proving_ground_v1/flu/2026-12-05T123004Z.jsonl
+12d53206007f8662abbb19dd0499ca0d9eba1d14288cb7f4afa0e9b23da07c5d  324240  forward/proving_ground_v2/flu/2026-12-05T133004Z.jsonl
