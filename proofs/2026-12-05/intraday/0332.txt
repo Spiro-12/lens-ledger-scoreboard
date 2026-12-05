@@ -1,0 +1,10 @@
+Lens & Ledger decision-log and forward-forecast fingerprint (paths, sizes and hashes only, no content)
+utc_date: 2026-12-05
+written_utc: 2026-12-05T03:32:39Z
+rolling_sha256: 6cf4db98be1c712804ff3de8fe032a32b2e997f043429c786c7bd172c89e12c5
+rule: sha256 of lines '<sha256>  <bytes>  <path>\n' sorted by path (path relative to raw/, or forward/<label>/... for forward-test forecast files); each file hashed over its first <bytes> bytes
+files: 3
+
+43f131a53e27038b2ca657c642c52197c7bea5f544f9d4de7ae65b88c5d681e7  545  decisions/2026-12-05/contest_comments-03-20261205T032821-73240.jsonl.gz
+84dddad8bea4ef731c29468008295ef0755c1be4f588ad3a95e5e51babacd9ec  2983  decisions/2026-12-05/contest_forecasts-03-20261205T032821-73240.jsonl.gz
+a62b59116f7399446901aa5de26b409c3d46be940884d02d129c8148bb989f57  454  decisions/2026-12-05/contest_submissions-03-20261205T032821-73240.jsonl.gz
