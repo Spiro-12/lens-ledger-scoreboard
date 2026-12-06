@@ -1,0 +1,13 @@
+Lens & Ledger decision-log and forward-forecast fingerprint (paths, sizes and hashes only, no content)
+utc_date: 2026-12-06
+written_utc: 2026-12-06T03:58:02Z
+rolling_sha256: 993b58f60c712d9b73379860a2415954a80a8ce7aec500daef2c53f3241156c6
+rule: sha256 of lines '<sha256>  <bytes>  <path>\n' sorted by path (path relative to raw/, or forward/<label>/... for forward-test forecast files); each file hashed over its first <bytes> bytes
+files: 6
+
+bf89da3880858dca2f20e9aefd4d3d8ca0c479057f4e0d8b2fa5f3bdab32e2f9  1210773  decisions/2026-12-06/contest_forecasts-00-20261206T001006-62416.jsonl.gz
+36a84a53d88263155643ffa960a042c04a5e65e48da80f64657ee3d00827d187  207374  decisions/2026-12-06/contest_forecasts-00-20261206T005650-62416.jsonl.gz
+471bb3a55beb38b994290fee8fb6f1ca6600b226959bc672fab761c385e8a667  1078  decisions/2026-12-06/contest_forecasts-03-20261206T035229-62210.jsonl.gz
+d8181160585a1a99c4e81282cbc56c7c5754274ea8621eb7ec39953738ec72b7  11434  decisions/2026-12-06/contest_submissions-00-20261206T001006-62416.jsonl.gz
+514038a11649a1bea0cee7b29eafb6982578b0fd6e6ae3b7861e0964afaf7244  11418  decisions/2026-12-06/contest_submissions-00-20261206T005650-62416.jsonl.gz
+09f4ff7b05aee9ceef004490d685abdf15001f1e9aeb12de2bf1c271958e9aaa  222  decisions/2026-12-06/contest_submissions-03-20261206T035229-62210.jsonl.gz
