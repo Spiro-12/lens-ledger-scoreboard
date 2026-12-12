@@ -1,0 +1,91 @@
+{
+  "utc_date": "2026-12-10",
+  "simulated_fake_money_only": true,
+  "files": [
+    {
+      "path": "ops/2026-12-10/errors-00-20261210T000018-1126.jsonl.gz",
+      "sha256": "f0290934323aaaa1c85ab2a1b5d1eef8a5b87dcc297733ba19aa0ca7e63e640a",
+      "bytes": 185
+    },
+    {
+      "path": "ops/2026-12-10/errors-00-20261210T001000-1094.jsonl.gz",
+      "sha256": "c5e3697631e29860cd44c6ee16e5ff44697241d2839330f5dcc25948631b5442",
+      "bytes": 151
+    },
+    {
+      "path": "ops/2026-12-10/errors-00-20261210T002755-1094.jsonl.gz",
+      "sha256": "12e937bb8a3c2a6d70531d010df5f9d94f9603ee77fc55638f48dc538641efb3",
+      "bytes": 230
+    },
+    {
+      "path": "ops/2026-12-10/errors-00-20261210T004039-1094.jsonl.gz",
+      "sha256": "891a5dd44c8a6ed94417b12a101bcd3b8cc020021b5ee2baa528b42b591e6cbf",
+      "bytes": 755
+    },
+    {
+      "path": "ops/2026-12-10/errors-00-20261210T004104-1126.jsonl.gz",
+      "sha256": "f84def22f32a1ee5b450a0de2a10427ee6c44a19db9a2c8d96f34ce7f45ea51d",
+      "bytes": 335
+    },
+    {
+      "path": "ops/2026-12-10/errors-00-20261210T005333-1094.jsonl.gz",
+      "sha256": "ad29f564131b16f2eb48e1ae7bc2952abe1b5caed65a2a7f979bd2447f89702c",
+      "bytes": 237
+    },
+    {
+      "path": "ops/2026-12-10/errors-01-20261210T010425-1094.jsonl.gz",
+      "sha256": "79c56b58c085a95f0cb4ce115ba8f51cb83b32b75333fbfa965911f7ee20adfb",
+      "bytes": 240
+    },
+    {
+      "path": "ops/2026-12-10/errors-01-20261210T014040-1094.jsonl.gz",
+      "sha256": "de629e01a7d43b8e425ccf88fd85c17d4b240f7984d59c4d6383b89af230e5e1",
+      "bytes": 753
+    },
+    {
+      "path": "ops/2026-12-10/errors-01-20261210T014104-1126.jsonl.gz",
+      "sha256": "263ae51df2d8e48c2ca785fa7a5be9b7f37c19141c68b5c70cd25c955e6dc8bc",
+      "bytes": 333
+    },
+    {
+      "path": "ops/2026-12-10/errors-02-20261210T024040-1094.jsonl.gz",
+      "sha256": "3f7e775661548e6d0867d0cf6971ac57ff06ccfc6bec59801c94327a09121777",
+      "bytes": 757
+    },
+    {
+      "path": "ops/2026-12-10/errors-02-20261210T024104-1126.jsonl.gz",
+      "sha256": "9f022b2de3dfecf1e036736d63eed38b5d399802c5d200b98cd6cb39b43893e2",
+      "bytes": 334
+    },
+    {
+      "path": "ops/2026-12-10/errors-03-20261210T034041-1094.jsonl.gz",
+      "sha256": "510719ab7a66aa0350ed3e9f911013312e02f060f210ed7d535f497284fe2e90",
+      "bytes": 757
+    },
+    {
+      "path": "ops/2026-12-10/errors-03-20261210T034104-1126.jsonl.gz",
+      "sha256": "424c1ca60c40eadd314ce65a56096c7f5a31291e59db70e85e030808fc81aebd",
+      "bytes": 335
+    },
+    {
+      "path": "ops/2026-12-10/errors-04-20261210T044042-1094.jsonl.gz",
+      "sha256": "76bec0e667810878d9915fb52582f117fda408434b4fec86d5844e6a1eed9236",
+      "bytes": 760
+    },
+    {
+      "path": "ops/2026-12-10/errors-04-20261210T044104-1126.jsonl.gz",
+      "sha256": "7c2b9b9db40d613cf2a1ac8f8664484a026bd67eb7af0c1c66045ded18b59def",
+      "bytes": 335
+    }
+  ],
+  "root_sha256": "80bff7727e976b79373801b906a520b674ed303d390e06e6c124bcf625391922",
+  "root_rule": "sha256 of lines '<sha256>  <path>\\n' sorted by path",
+  "forward_sources": {
+    "forward/weather_v2_highs/": "forecast files, each written once before its answer is known (weather: before the forecast day starts; proving grounds: before the first official print), by the forward test in the private folder weather_v2/forward/forecasts/; listed on the UTC date their file was last modified (written)",
+    "forward/weather_v2_lows/": "forecast files, each written once before its answer is known (weather: before the forecast day starts; proving grounds: before the first official print), by the forward test in the private folder weather_v2_lows_forward/forecasts/; listed on the UTC date their file was last modified (written)",
+    "forward/weather_v1_skill/": "forecast files, each written once before its answer is known (weather: before the forecast day starts; proving grounds: before the first official print), by the forward test in the private folder weather_skill/forecasts/; listed on the UTC date their file was last modified (written)",
+    "forward/proving_ground_v1/": "forecast files, each written once before its answer is known (weather: before the forecast day starts; proving grounds: before the first official print), by the forward test in the private folder proving_ground/forward/forecasts/; listed on the UTC date their file was last modified (written)",
+    "forward/proving_ground_v2/": "forecast files, each written once before its answer is known (weather: before the forecast day starts; proving grounds: before the first official print), by the forward test in the private folder proving_ground_v2/forward/forecasts/; listed on the UTC date their file was last modified (written)",
+    "forward/weather_multimodel_m5/": "forecast files, each written once before its answer is known (weather: before the forecast day starts; proving grounds: before the first official print), by the forward test in the private folder weather_multimodel/forward/forecasts/; listed on the UTC date their file was last modified (written)"
+  }
+}
