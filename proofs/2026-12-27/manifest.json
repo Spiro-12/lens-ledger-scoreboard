@@ -1,0 +1,384 @@
+{
+  "utc_date": "2026-12-27",
+  "simulated_fake_money_only": true,
+  "files": [
+    {
+      "path": "ops/2026-12-27/errors-00-20261227T000637-75896.jsonl.gz",
+      "sha256": "a0e85383cac46caf70f4de2b38fef6889cc7a9d26a59f06daae3dae06ef56e0c",
+      "bytes": 756
+    },
+    {
+      "path": "ops/2026-12-27/errors-00-20261227T000643-75864.jsonl.gz",
+      "sha256": "c1495757fe9f4db8c8f4ad6bd893505ea8b13e0b543026d110b82e1d3c14d5c7",
+      "bytes": 327
+    },
+    {
+      "path": "ops/2026-12-27/errors-00-20261227T000723-75864.jsonl.gz",
+      "sha256": "fff1040920a3ef0504ad9cf5e4204e065bc46d89201941411d3df1dcb2663c24",
+      "bytes": 185
+    },
+    {
+      "path": "ops/2026-12-27/errors-00-20261227T001000-75896.jsonl.gz",
+      "sha256": "e5dfd0fd3b006f00540dbfeebbb2ee49bc878d9a811b705660f73365b5cb6542",
+      "bytes": 151
+    },
+    {
+      "path": "ops/2026-12-27/errors-00-20261227T001349-75864.jsonl.gz",
+      "sha256": "0a6a773e0e50004f0aefc9843e279403aebea14c22d3238792cfd1e977580848",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-00-20261227T001906-75896.jsonl.gz",
+      "sha256": "b0efc1230d748f85a20ae67890b4c2b504285f4a0a26bc14ab9475134ac7ad11",
+      "bytes": 230
+    },
+    {
+      "path": "ops/2026-12-27/errors-01-20261227T010638-75896.jsonl.gz",
+      "sha256": "7d32e2b33d3bcb82399bfc6e483bb09d0d458357c789d2ccddd1f260ccc2a788",
+      "bytes": 756
+    },
+    {
+      "path": "ops/2026-12-27/errors-01-20261227T010643-75864.jsonl.gz",
+      "sha256": "2b373c3018c47a1267862627a9d97b9d1101f3ec29bc7a23084d925a55ae3012",
+      "bytes": 332
+    },
+    {
+      "path": "ops/2026-12-27/errors-01-20261227T011349-75864.jsonl.gz",
+      "sha256": "137b3e9370a119733693a321bd3fdd24b636edb5ccde0d1b941076ca256c0154",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-02-20261227T020638-75896.jsonl.gz",
+      "sha256": "0497d0fea07be50cdb973028c0af8e76ea59f3dd9b4ff3a6ef0aa0e7e9d22e7c",
+      "bytes": 755
+    },
+    {
+      "path": "ops/2026-12-27/errors-02-20261227T020643-75864.jsonl.gz",
+      "sha256": "12be2200d4a8a656bb636e71da50af2c0ef2356d9aac277a0e476f86ffa39317",
+      "bytes": 333
+    },
+    {
+      "path": "ops/2026-12-27/errors-02-20261227T021349-75864.jsonl.gz",
+      "sha256": "f7b5528b36781f5541d56e0106bb7dc2e5bac49ae743fc13ac3202e6a182f4c1",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-03-20261227T030639-75896.jsonl.gz",
+      "sha256": "6594ac21f8e3d3d24cba09e797c61f83650843935feab1756aab3c0af5e5fbf5",
+      "bytes": 754
+    },
+    {
+      "path": "ops/2026-12-27/errors-03-20261227T030643-75864.jsonl.gz",
+      "sha256": "9c65ebebf4f62967b2dafdf5378a018247a696b7d49bfb6ddb594e8dd7041a74",
+      "bytes": 332
+    },
+    {
+      "path": "ops/2026-12-27/errors-03-20261227T031349-75864.jsonl.gz",
+      "sha256": "9a5871a2580fa54d677ac153499a3722a93327f00e577e166a225df7d5f97a04",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-04-20261227T040638-75896.jsonl.gz",
+      "sha256": "64fc60735877898527f38119c9c156a968ecfeec3ae9c45f25a13f43b4289986",
+      "bytes": 755
+    },
+    {
+      "path": "ops/2026-12-27/errors-04-20261227T040643-75864.jsonl.gz",
+      "sha256": "eae511f4c145a1e902166832cd3e19a5ee73616bbcc0564faefee1bfd51799b9",
+      "bytes": 332
+    },
+    {
+      "path": "ops/2026-12-27/errors-04-20261227T041349-75864.jsonl.gz",
+      "sha256": "f6448978650c00fffc00b8a3580166fdda8fdab3fda1d3cc9a59f66608b79bad",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-05-20261227T050638-75896.jsonl.gz",
+      "sha256": "b074ceb901dc3e0626235ca7c4acca8a792b391419fea8d41ed31786b613c2dd",
+      "bytes": 752
+    },
+    {
+      "path": "ops/2026-12-27/errors-05-20261227T050643-75864.jsonl.gz",
+      "sha256": "cbac81b52943e1d08f973e42e7a8afee4b9dcaa85b4e75751deca73aaa74aeaa",
+      "bytes": 331
+    },
+    {
+      "path": "ops/2026-12-27/errors-05-20261227T051349-75864.jsonl.gz",
+      "sha256": "349c450c284e731f078f93ebec03425d3cd7ee2c0cb26d2febbd54ae28c66798",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-06-20261227T060638-75896.jsonl.gz",
+      "sha256": "ca32c94cd017dac8a148552d42a5299903acc38d9c526d0c6d74aee80ad65dbd",
+      "bytes": 757
+    },
+    {
+      "path": "ops/2026-12-27/errors-06-20261227T060643-75864.jsonl.gz",
+      "sha256": "45766ae2e67f2c2f808e25b0527bcc2327d9735b4eb65b24f1f40d971a1b4334",
+      "bytes": 331
+    },
+    {
+      "path": "ops/2026-12-27/errors-06-20261227T061349-75864.jsonl.gz",
+      "sha256": "9b92711245bf0ff1d9da30bf630739d6a4993781ca30830c8faedbc55232e0ad",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-07-20261227T070639-75896.jsonl.gz",
+      "sha256": "79d080f334605dcc6c966f314ee6ec7c6ae56d95d365bf06cb02497991ad44a9",
+      "bytes": 753
+    },
+    {
+      "path": "ops/2026-12-27/errors-07-20261227T070643-75864.jsonl.gz",
+      "sha256": "fee2d9cfbc412d1a0eb18671011f26fcef6472d65b74c31ab0f0244793f076bb",
+      "bytes": 336
+    },
+    {
+      "path": "ops/2026-12-27/errors-07-20261227T071349-75864.jsonl.gz",
+      "sha256": "82fb39e5dd0f434505bad8ac0c4a41a52637fe5399fdeb2df1a1a157591676c0",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-08-20261227T080639-75896.jsonl.gz",
+      "sha256": "f6818700000dd696a1f9335a8570602aca3951e9fac83ef4af1cc4e89c9f8720",
+      "bytes": 755
+    },
+    {
+      "path": "ops/2026-12-27/errors-08-20261227T080643-75864.jsonl.gz",
+      "sha256": "b62945f65ba1f56efff9242e951f9a59029a7356461e87243c2f0e7905b5fa4c",
+      "bytes": 333
+    },
+    {
+      "path": "ops/2026-12-27/errors-08-20261227T081349-75864.jsonl.gz",
+      "sha256": "475fc7db2bc93c07925326d9b62b795167e3342923bc9d0f7e782b7d4e866bc3",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-09-20261227T090639-75896.jsonl.gz",
+      "sha256": "cd565976538336540b89b769000163fc32d16dac66101f6f53377fc91bfb3c31",
+      "bytes": 762
+    },
+    {
+      "path": "ops/2026-12-27/errors-09-20261227T090644-75864.jsonl.gz",
+      "sha256": "a6b2961f1a10ae3ff40aafa8d64ee2794d858efe9dd329f9332cb11646a0b3a3",
+      "bytes": 334
+    },
+    {
+      "path": "ops/2026-12-27/errors-09-20261227T091952-75864.jsonl.gz",
+      "sha256": "4d340b979bd30283d824f059e4940509e8fe7146e76b239b8781dcaf2d13bbb2",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-10-20261227T100639-75896.jsonl.gz",
+      "sha256": "66d00ad263f2ac2280477218fad664ab0093cc411e4349137d758c25623bacd8",
+      "bytes": 760
+    },
+    {
+      "path": "ops/2026-12-27/errors-10-20261227T100644-75864.jsonl.gz",
+      "sha256": "c6596f08cc6a8dcbd133dcf561f1982baf40f227b349ab1391af312688cd746e",
+      "bytes": 336
+    },
+    {
+      "path": "ops/2026-12-27/errors-10-20261227T102348-75864.jsonl.gz",
+      "sha256": "4c10c03789ce6cbd994a6f61d32d180dde5a0fa2b185b4d4e54b51d74f1af6b8",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-11-20261227T110639-75896.jsonl.gz",
+      "sha256": "33ae2d65f8e8f78f1c9249810d451a072ef245d86a0b34ea5c0beaf6f3b9a0fb",
+      "bytes": 759
+    },
+    {
+      "path": "ops/2026-12-27/errors-11-20261227T110645-75864.jsonl.gz",
+      "sha256": "d71f62e87ed7b37e9045b853d94040342aef195a116061379307e857bb589033",
+      "bytes": 335
+    },
+    {
+      "path": "ops/2026-12-27/errors-11-20261227T112348-75864.jsonl.gz",
+      "sha256": "bed7aea4a4184f49aa5bcab6376e363e8a0b108c8fd5cccd0a62bb71bc7fe2a5",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-12-20261227T120640-75896.jsonl.gz",
+      "sha256": "e24d604b752e3b5dc70016be9caa64a420a9496e059740b35ac467f707f2c557",
+      "bytes": 755
+    },
+    {
+      "path": "ops/2026-12-27/errors-12-20261227T120645-75864.jsonl.gz",
+      "sha256": "54f8f8dabf9bef42c635a9f11fe2b54813db6a92ee0e5b2d0227786a7e91baa1",
+      "bytes": 337
+    },
+    {
+      "path": "ops/2026-12-27/errors-12-20261227T122348-75864.jsonl.gz",
+      "sha256": "8ac951012ed202004dc663b620d411097645ec03e1d6dc63bcbd28103f28c517",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-13-20261227T130640-75896.jsonl.gz",
+      "sha256": "96bca36a63f245141553e2cd94cc623725462f746a8c6c44a62359c2774541b3",
+      "bytes": 754
+    },
+    {
+      "path": "ops/2026-12-27/errors-13-20261227T130645-75864.jsonl.gz",
+      "sha256": "12c8ba4bfe385edfb410697cc44c4ab38d5b386a4372392bbeeba3e6c08b24c3",
+      "bytes": 334
+    },
+    {
+      "path": "ops/2026-12-27/errors-13-20261227T133253-75864.jsonl.gz",
+      "sha256": "d109f953e5931f29e304a70a0827cf5594a8052f07e53d8d6a225a8ddbff4be2",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-14-20261227T140641-75896.jsonl.gz",
+      "sha256": "ea2235fbdf864d393dce4ab4e51ec7851692138a029568248f7c72b47a3eadda",
+      "bytes": 752
+    },
+    {
+      "path": "ops/2026-12-27/errors-14-20261227T140645-75864.jsonl.gz",
+      "sha256": "a87b72849fb5e5bed730bc162ee465297c61e78b8f7437b5293be5b7f044e419",
+      "bytes": 337
+    },
+    {
+      "path": "ops/2026-12-27/errors-14-20261227T144045-75864.jsonl.gz",
+      "sha256": "2a099829c133d717aac85335e1612c1e13393b8f263533e903f0e53e179d831d",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-15-20261227T150641-75896.jsonl.gz",
+      "sha256": "0df12f9fc1f5dbb14489c4e06a9db5d4936a231b04245820d3a1ed80e63df191",
+      "bytes": 756
+    },
+    {
+      "path": "ops/2026-12-27/errors-15-20261227T150645-75864.jsonl.gz",
+      "sha256": "fcd72f65348708be4254e58c8f838e9e9d04a9d44c226c572c01ea72b63ebdc9",
+      "bytes": 336
+    },
+    {
+      "path": "ops/2026-12-27/errors-15-20261227T154045-75864.jsonl.gz",
+      "sha256": "de05f39927086d3ca7d53a75be11cfc7c570be1cd245c14b938a153f37a8697a",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-16-20261227T160642-75896.jsonl.gz",
+      "sha256": "b48a5e5773ecfe79f58e4113ca5d3ea9420238259373b76faadef07556305774",
+      "bytes": 757
+    },
+    {
+      "path": "ops/2026-12-27/errors-16-20261227T160646-75864.jsonl.gz",
+      "sha256": "93ad294e7e05a500348bc7d66849ea85375ec8c5a556743429f681804f024298",
+      "bytes": 337
+    },
+    {
+      "path": "ops/2026-12-27/errors-16-20261227T164408-75864.jsonl.gz",
+      "sha256": "c2d06c32cde87136a398cfa93666b7b709a551f9b1828ca9591fea03bb8abf18",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-17-20261227T170642-75896.jsonl.gz",
+      "sha256": "54dd7bf56009b18b4f42d152f273eb964d308de82010798323191b0bb054a63a",
+      "bytes": 758
+    },
+    {
+      "path": "ops/2026-12-27/errors-17-20261227T170646-75864.jsonl.gz",
+      "sha256": "15b146336f5230d58e1bcf50a8de10976a2f4d6807353d401a4f98abb89d74f8",
+      "bytes": 336
+    },
+    {
+      "path": "ops/2026-12-27/errors-17-20261227T174408-75864.jsonl.gz",
+      "sha256": "a5b01d0dbd8a89d176a989910300ee77f481b567f4feab26187def698115148f",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-18-20261227T180642-75896.jsonl.gz",
+      "sha256": "ff9ad96471d2fb7e93130e4c54d99431cb8b7fbb5fc2ea39f2084e988ca5611e",
+      "bytes": 760
+    },
+    {
+      "path": "ops/2026-12-27/errors-18-20261227T180646-75864.jsonl.gz",
+      "sha256": "43b82a11d242c615dcb40952f768eb407e52e99eb9b6f7d058eb80ade823d877",
+      "bytes": 335
+    },
+    {
+      "path": "ops/2026-12-27/errors-18-20261227T184408-75864.jsonl.gz",
+      "sha256": "97183929e2122ade5aca9644ddebc554e384a8f12a2f262cbc94b34d69eee244",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-19-20261227T190642-75896.jsonl.gz",
+      "sha256": "71a104f1d5d33b7b1081609de168a0d8491b35ac82818a9b91045c0f43f6999d",
+      "bytes": 758
+    },
+    {
+      "path": "ops/2026-12-27/errors-19-20261227T190646-75864.jsonl.gz",
+      "sha256": "b92e4e7222d7c077d767f9b1654fa7cf3a339a7f4fa3c0ded86c33b68aa6cdaa",
+      "bytes": 336
+    },
+    {
+      "path": "ops/2026-12-27/errors-19-20261227T194408-75864.jsonl.gz",
+      "sha256": "13a72b6e2b845ac6a7aa980389f96bf2f72a5fda4cd241b6903c4366ea7202cc",
+      "bytes": 188
+    },
+    {
+      "path": "ops/2026-12-27/errors-20-20261227T200643-75896.jsonl.gz",
+      "sha256": "321dd2053d416bbf19339684214e2d921575f82acc26d07cff84acdc703fe932",
+      "bytes": 755
+    },
+    {
+      "path": "ops/2026-12-27/errors-20-20261227T200646-75864.jsonl.gz",
+      "sha256": "3c26d5c7965f9872c2c3ea873c1bb68edd70e80bfa0d403ad272e6269a1b261b",
+      "bytes": 336
+    },
+    {
+      "path": "ops/2026-12-27/errors-20-20261227T204408-75864.jsonl.gz",
+      "sha256": "334840ef8f1cdba8cb2d207bb29affb2c8ded215396f8e88ffdfeb358e641a4a",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-21-20261227T210643-75896.jsonl.gz",
+      "sha256": "afae9733a96af0c19f538c882045e70e3e83276198110e3088b760fc9c431fcf",
+      "bytes": 759
+    },
+    {
+      "path": "ops/2026-12-27/errors-21-20261227T210646-75864.jsonl.gz",
+      "sha256": "4fd97e9fffbf89980e90099c18964a30948f8c605b98d96b94674949e3bcc373",
+      "bytes": 337
+    },
+    {
+      "path": "ops/2026-12-27/errors-21-20261227T214408-75864.jsonl.gz",
+      "sha256": "bf604be6bf038dc6078f75d27aafd8c144c9f8dc685efeda873ef8c9c21aff81",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-22-20261227T220643-75896.jsonl.gz",
+      "sha256": "bca9949df2359d8ef81e7b122b40694e3dd6747ac4d4cf7b7a3ea05ba266a733",
+      "bytes": 757
+    },
+    {
+      "path": "ops/2026-12-27/errors-22-20261227T220646-75864.jsonl.gz",
+      "sha256": "2f026d1ee4b6e25e9f57ecc180562b76ef73630d0ba9769ac628b07f81ab5f3b",
+      "bytes": 337
+    },
+    {
+      "path": "ops/2026-12-27/errors-22-20261227T224408-75864.jsonl.gz",
+      "sha256": "c0a3de2088fcf9762882ecfb7d2c0b4fe73fc6d535d18f64f33579fd5e28173c",
+      "bytes": 187
+    },
+    {
+      "path": "ops/2026-12-27/errors-23-20261227T230643-75896.jsonl.gz",
+      "sha256": "1273644e51903a1654a52fd4182bfb00817cd9a1dad72a15bd8a269b12f27121",
+      "bytes": 754
+    },
+    {
+      "path": "ops/2026-12-27/errors-23-20261227T230646-75864.jsonl.gz",
+      "sha256": "eaf3193e739d825d538b499cbe67e3edd04030848dc46540620ea9b8bdaffcc6",
+      "bytes": 337
+    },
+    {
+      "path": "ops/2026-12-27/errors-23-20261227T234408-75864.jsonl.gz",
+      "sha256": "4dd0e4fc10a9ae5a32456407e225b59e28cfa4461ff9c960c2a648f11dcb7184",
+      "bytes": 187
+    }
+  ],
+  "root_sha256": "5805838332aaaff6ec0d3b5baffee0700423f5d636bb9527bee786125ead2e29",
+  "root_rule": "sha256 of lines '<sha256>  <path>\\n' sorted by path",
+  "collected_on": "lens-recorder (Google Cloud, Sydney)"
+}
